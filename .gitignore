@@ -1,0 +1,13 @@
+.env
+.claude/
+creds
+nul
+
+# Default WP themes/plugins (come from Docker image)
+themes/twentytwentythree/
+themes/twentytwentyfour/
+themes/twentytwentyfive/
+themes/index.php
+plugins/akismet/
+plugins/hello.php
+plugins/index.php
